@@ -1,0 +1,28 @@
+# Core dependencies
+fastapi
+uvicorn
+python-multipart
+
+# PDF Processing
+PyMuPDF
+
+# Embeddings
+sentence-transformers
+
+# Vector Store
+chromadb
+
+# Ollama client
+ollama
+requests
+
+# LangChain RAG
+langchain
+langchain-community
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+langchain-core
+
+# Data validation
+pydantic
